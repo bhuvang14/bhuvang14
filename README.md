@@ -47,6 +47,7 @@ Contact:    gurubhuvan844@gmail.com
 | 🔒 | **ECDAT** *(Smart India Hackathon 2026)* | Post-quantum cryptography discovery and migration tool: generates a Cryptographic Bill of Materials (CBOM) that inventories quantum-vulnerable assets across an organization, scores each by migration urgency (Mosca's theorem) and supports migration planning. Private until the hackathon concludes. | `Python` `CodeBERT` `tree-sitter` `CycloneDX` |
 | 🎓 | [**Apprentice.ai**](https://github.com/bhuvang14/Apprentice.ai) | Faculty infrastructure manager: cuts the time faculty lose to repetitive documentation and compliance reporting (NAAC/NBA/IQAC) with auto-fill, report generation, deadline tracking and role-based access. | `Python` `React` |
 | 🏋️ | [**Workout-DBMS**](https://github.com/bhuvang14/Workout-DBMS) | DBMS course project: a workout/gym database system built end to end, from schema design to queries. | `TypeScript` |
+| 🌳 | [HeatSense](https://github.com/bhuvang14/heatsense) | Urban heat planting prioritiser for Bengaluru: ranks where a tree cools most for the most exposed people across all 243 BBMP wards. XGBoost with spatial (ward-held-out) CV, SHAP explanations, per-ward cooling efficiency, and a Leaflet app with an NDVI what-if slider. Demo runs on synthetic data, with a Google Earth Engine export path for real LST. | `Python` `XGBoost` `SHAP` `Flask` `Leaflet` `Earth Engine` |
 
 ---
 
